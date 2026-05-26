@@ -12,12 +12,10 @@
   <link rel="stylesheet" href="css/dark-romantic.css" />
   <link rel="stylesheet" href="css/performance.css" />
   <link rel="stylesheet" href="css/gpu-optimization.css" />
-  <!-- Device tier detection: runs synchronously so later scripts can read window.DeviceTier -->
   <script src="js/device-tier-system.js"></script>
 </head>
 <body>
 
-  <!-- ===== GLOBAL CINEMATIC BACKGROUND (fixed, z=-10, one unified layer) ===== -->
   <div id="global-bg-layer" aria-hidden="true"></div>
 
   <!-- ===== INTRO SCENE ===== -->
@@ -48,7 +46,6 @@
     <div id="intro-overlay"></div>
   </div>
 
-  <!-- Fixed ambient layers — live at body level so they cover ALL sections -->
   <div class="cinematic-vignette"></div>
   <canvas id="particle-canvas"></canvas>
   <div id="falling-petals"></div>
@@ -83,10 +80,6 @@
           <div class="scroll-arrow">↓</div>
         </a>
       </div>
-      
-        
-        
-        
       </div>
     </section>
 
@@ -101,11 +94,10 @@
           </div>
           <p class="msg-label">from my heart</p>
           <h2 class="msg-title">You are my<br/><em>wildest dream</em><br/>come true.</h2>
-          <p class="msg-body">Happy birthday to the most beautiful soul I’ve ever known. In a world full of ordinary moments, you are the extraordinary one. The way you laugh, the way you care, the way you simply exist somehow makes everything around me feel softer and brighter. Meeting you changed something in me, and ever since then, my days have felt warmer just because you’re part of them.</p>
-          <p class="msg-body">I really hope this year gives you all the love, happiness, and peace you deserve, because honestly, no one deserves beautiful things more than you do. And if there’s one thing I’ll always be grateful for, it’s you — your heart, your presence, and the way you make life feel so special without even trying. So today, I just hope you feel as loved as you make everyone around you feel, especially me.</p>
-          <p class="msg-body">These flowers are not enough. No words ever could be. But they carry every unspoken feeling I hold for you, pressed between their petals like tiny love letters waiting to be found. I wish I could put every feeling I have for you into something you could hold forever, but for now, these flowers will have to try saying all the things my heart can’t explain properly.</p>
-          <p class="msg-body">On your birthday, I just want you to know how deeply loved you are. Not just today, but in every quiet moment, every late-night thought, and every little second where my mind somehow finds its way back to you. You’ve become such a beautiful part of my life, and honestly, loving you feels like the easiest thing my heart has ever done.</p>
-          
+          <p class="msg-body">Selamat ulang tahun buat jiwa paling indah yang pernah aku kenal. Di dunia yang penuh sama momen-momen biasa, kamu adalah yang luar biasa. Cara kamu ketawa, cara kamu peduli, cara kamu ada aja entah gimana bikin segalanya di sekitar aku terasa lebih hangat dan lebih cerah. Ketemu kamu ngubah sesuatu dalam diri aku, dan sejak saat itu, hari-hariku jadi jauh lebih berarti cuma karena kamu ada di dalamnya.</p>
+          <p class="msg-body">Aku beneran berharap tahun ini ngasih kamu semua cinta, kebahagiaan, dan ketenangan yang kamu layak dapetin, karena jujur, nggak ada orang yang lebih pantas dapet hal-hal indah selain kamu. Dan kalau ada satu hal yang akan selalu aku syukuri, itu adalah kamu — hatimu, kehadiranmu, dan cara kamu bikin hidup terasa begitu spesial tanpa kamu sadar sendiri. Jadi hari ini, aku cuma berharap kamu ngerasa dicintai sebesar kamu bikin orang-orang di sekitarmu ngerasa, terutama aku.</p>
+          <p class="msg-body">Bunga-bunga ini nggak akan pernah cukup. Kata-kata pun nggak akan pernah bisa. Tapi semuanya bawa setiap perasaan yang nggak terucap yang aku simpan buat kamu, terjepit di antara kelopaknya kayak surat-surat cinta kecil yang nunggu buat ditemukan. Aku pengen banget nuangin semua perasaan yang aku punya buat kamu ke dalam sesuatu yang bisa kamu pegang selamanya, tapi untuk sekarang, biar bunga-bunga ini yang nyoba ngomong semua hal yang hati aku nggak bisa jelasin dengan bener.</p>
+          <p class="msg-body">Di hari ulang tahunmu ini, aku cuma mau kamu tau betapa dalamnya kamu dicintai. Bukan cuma hari ini, tapi di setiap momen yang sunyi, setiap pikiran di tengah malam, dan setiap detik kecil di mana pikiranku entah kenapa selalu balik lagi ke kamu. Kamu udah jadi bagian yang begitu indah dari hidup aku, dan jujur, mencintai kamu terasa kayak hal termudah yang pernah hati aku lakukan.</p>
           <div class="msg-signature">— Always yours 🌹</div>
         </div>
       </div>
@@ -185,7 +177,6 @@
     <footer><p>🌸 crafted with love & petals 🌸</p></footer>
   </div>
 
-  <!-- Scripts — tier already set in <head>; engine files load in dependency order -->
   <script src="js/render-loop.js"></script>
   <script src="js/particle-pool.js"></script>
   <script src="js/performance-manager.js"></script>
